@@ -1,35 +1,7 @@
-# Inbum Heo
+# [Inbum Heo (허인범) · Research Homepage](https://inbum1025.github.io/)
 
-Personal GitHub Pages site for Inbum Heo.
+I study how well AI systems read text and recognize the layout of a document. At the iSoft Lab at Chungnam National University, I build datasets and benchmarks for document understanding. My work includes correcting OCR errors and evaluating how reliably vision-language models interpret what they see.
 
-## Local Preview
-
-Open `index.html` directly in a browser, or run:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## GitHub Pages
-
-Target URL:
-
-```text
-https://inbum1025.github.io/
-```
-
-Use a repository named exactly:
-
-```text
-inbum1025.github.io
-```
-
-Enable GitHub Pages from the repository settings and set the source to the root of the default branch.
-
-## Optional Assets To Add
-
-- Paper PDFs for accepted publications
-- Representative figures or teaser images for LED, CSAT LLM Evaluation, DocLayGen, and hallucination analysis
-- Google Scholar, ORCID, Semantic Scholar, or lab profile links
+- [Publications](https://inbum1025.github.io/pages/publications.html) — Papers on document layout analysis, OCR, and model evaluation.
+- [Projects](https://inbum1025.github.io/pages/projects.html) — A leaderboard for the Korean CSAT math exam and projects in satellite and astronomical imaging.
+- [Education and experience](https://inbum1025.github.io/pages/cv.html) — My academic background and work experience.
